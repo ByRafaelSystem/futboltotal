@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "5.9",
+  "versionCode": 50,
+  "versionName": "6.0",
   "url": "https://github.com/ByRafaelSystem/futboltotal/releases/latest/download/FutbolTotal.apk",
-  "notes": "Actualización obligatoria.\n\n🔒 Mejoras de seguridad.\n📅 Agenda nueva: más partidos en vivo, mejor organizados."
+  "notes": "Actualización obligatoria.\n\n🔒 Arreglos y mejoras de estabilidad.\n📅 Agenda en vivo: se actualiza sola, horarios corregidos.\n🎫 Nuevo plan sin anuncios: 5 USD por mes para hasta 4 dispositivos con el mismo token."
 }
