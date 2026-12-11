@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "6.2",
+  "versionCode": 53,
+  "versionName": "6.3",
   "url": "https://github.com/ByRafaelSystem/futboltotal/releases/latest/download/FutbolTotal.apk",
-  "notes": "Actualización obligatoria.\n\n🔒 Mejoras de seguridad.\n📺 Nueva lista de respaldo: Canales Premium."
+  "notes": "Actualización obligatoria.\n\n📲 NUEVO: Enviar a la TV (Cast)\n• Mandá a tu TV lo que estás viendo en el teléfono, con audio y a pantalla completa.\n• Al elegir la TV conectás por 📶 WiFi (tu red) o por ⚡ WiFi Direct (directo teléfono↔TV, más fluido)."
 }
